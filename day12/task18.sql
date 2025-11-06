@@ -1,0 +1,1 @@
+DELETE FROM movies WHERE CAST(strftime("%Y", release_date) AS INT) = 1990;

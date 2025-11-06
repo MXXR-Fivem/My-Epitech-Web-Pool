@@ -1,0 +1,161 @@
+@media (max-width: 767px) {
+    body {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin: 10px;
+    }
+    
+    .content{
+        display: flex;
+        flex-wrap: wrap;
+        flex-grow: 1;
+        gap: 1rem;
+    }
+
+    .blue {
+        background-color: #67B3DD;
+    }
+    
+    .green {
+        background-color: #9EE062;
+    }
+    
+    .secondSection {
+        flex-grow: 2;
+    }
+
+    article:nth-child(n+3) {
+        display: none;
+    }
+
+    .content > article {
+        flex: 100%;
+    }
+
+    .yellow {
+        background-color: #FEDF6B;
+    }
+
+    .red {
+        background-color: #FC302D;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    body {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin: 10px;
+    }
+
+    .content {
+        display: flex;
+        flex-wrap: wrap;
+        flex-grow: 1;
+        gap: 1rem;
+    }
+
+    .blue {
+        background-color: #67B3DD;
+    }
+
+    header {
+        width: 50%;
+    }
+    
+    .green {
+        background-color: #9EE062;
+    }
+
+    .secondSection {
+        flex-grow: 2;
+    }
+
+    article:nth-child(n+5) {
+        display: none;
+    }
+
+    article:nth-child(-n+4) {
+        display: block;
+    }
+
+    .content > article {
+        flex: 35%;
+    }
+
+    .yellow {
+        background-color: #FEDF6B;
+    }
+
+    .purple {
+        background-color: #6B2683;
+    }
+
+    .red {
+        background-color: #FC302D;
+    }
+}
+
+@media (min-width: 1024px) {
+    body {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin: 10px;
+    }
+
+    .content {
+        display: flex;
+        flex-wrap: wrap;
+        flex-grow: 1;
+        gap: 1rem;
+    }
+
+    .blue {
+        background-color: #67B3DD;
+    }
+    
+    header {
+        width: 50%;
+    }
+
+    .green {
+        background-color: #9EE062;
+    }
+
+    .secondSection {
+        flex-grow: 2;
+    }
+
+    article:nth-child(n+1) {
+        display: block;
+    }
+
+    .content > article {
+        flex: 32%;
+    }
+
+    .yellow {
+        background-color: #FEDF6B;
+    }
+
+    .purple {
+        background-color: #6B2683;
+    }
+
+    .red {
+        background-color: #FC302D;
+    }
+
+    .pink {
+        background-color: pink;
+    }
+}

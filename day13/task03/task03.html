@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 03</title>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>country-code</th>
+                <th>name</th>
+            </tr>
+        </thead>
+            <tbody id="countries-body">
+        </tbody>
+    </table>
+    <button id="loadBtn">Load countries</button>
+    <script>
+        document.getElementById("loadBtn").addEventListener("click", async function() {
+            try {
+                const response = await fetch("countries.json");
+                const data = await response.json();
+                const tbody = document.getElementById("countries-body");
+                tbody.innerHTML = "";
+                for (const [code, name] of Object.entries(data)) {
+                    const tr = document.createElement("tr");
+                    const tdCode = document.createElement("td");
+                    tdCode.textContent = code;
+                    const tdName = document.createElement("td");
+                    tdName.textContent = name;
+                    tr.appendChild(tdCode);
+                    tr.appendChild(tdName);
+                    tbody.appendChild(tr);
+                }
+            } catch(error) {
+                console.error("Error on loading countries:", error);
+            }
+        });
+    </script>
+</body>
+</html>

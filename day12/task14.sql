@@ -1,0 +1,1 @@
+UPDATE subscriptions SET name = "Premium++" WHERE id IN (SELECT MAX(id) FROM subscriptions);

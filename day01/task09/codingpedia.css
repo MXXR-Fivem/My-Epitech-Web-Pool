@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background-color: grey;
+}
+
+header {
+    display: grid;
+    justify-content: space-around;
+    align-items: center;
+    grid-template-columns: 5fr 1fr;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.box {
+    border: 2px solid black;
+    margin: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    background-color: white;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formdiv {
+    padding-top: 15px;
+    width: 97.5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.formdiv input {
+    width: 40%
+}
+
+.sex {
+    display: flex;
+    flex-direction: column;
+}
+
+.radiosex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.space {
+    display: flex;
+    justify-content: row;
+    max-width: 100%;
+}
+
+.submit {
+    max-height: 25px
+}
+
+.content {
+    background-color: grey;
+    display: flex;
+    gap: 10px;
+}
+
+.content main {
+    flex: 8;
+}
+
+.content aside {
+    flex: 2;
+}
+
+main p {
+    padding: 15px;
+}
+
+aside blockquote {
+    margin-left: 5%
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+footer address {
+    padding: 5px
+}

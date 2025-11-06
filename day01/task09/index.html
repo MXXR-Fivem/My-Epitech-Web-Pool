@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodingPedia</title>
+    <link rel="stylesheet" href="codingpedia.css">
+</head>
+
+<body>
+    <header class="box">
+        <h1>Welcome to CodingPedia!</h1>
+        <nav class="box">
+            <ul>
+                <li>
+                    <a href="index.html">Index</a>
+                </li>
+                <li>
+                    <a href="php.html">PHP</a>
+                </li>
+                <li>
+                    <a href="sql.html">SQL</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="space">
+        <div class="content">
+            <main class="box">
+                <p class="box">CodingPedia is a collective encyclopedia project on the Internet aiming to be universal and multi-lingual which functions as a wiki.<br>CodingPedia has for goal to offer freely reusable objective and verifiable content that anyone can modify and improve.</p>
+                <form class="form box">
+                    <div class="formdiv">
+                        <label for="firstname">First name:</label>
+                        <input type="text" id="firstname" name = "firstname" required="True">
+                    </div>
+                    
+                    <div class="formdiv">
+                        <label for="lastname">Last name:</label>
+                        <input type="text" id="lastname" name = "lastname" required="True">
+                    </div>
+                    
+                    <div class="formdiv">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name = "email" required="True">
+                    </div>
+                    
+                    <div class="formdiv">
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name = "age" min="3" max="99" maxlength="2">
+                    </div>
+                    
+                    <div class="formdiv">
+                        <label for="phone">Phone:</label>
+                        <input type="number" id="phone" name="phone" minlength="10" maxlength="10">
+                    </div>
+                    
+                    <div class="formdiv">
+                        <div class="sex">
+                            <label for="sex">Sex:</label>
+                            <label for="male">male</label>
+                            <label for="female">female</label>
+                        </div>
+                        <div class="radiosex">
+                            <input type="radio" id="male" name="sex" value="male" checked="True">
+                            <input type="radio" id="female" name="sex" value="female">
+                        </div>
+                    </div>
+            
+                    <div class="formdiv">
+                        <label for="color">Hair color:</label>
+                        <input type="color" name="color">
+                    </div>
+            
+                    <div class="formdiv">
+                        <label for="date">Date:</label>
+                        <input type="date" name="date" required="True">
+                    </div>
+            
+                    <div class="formdiv">
+                        <label for="techno">Technology:</label>
+                        <select name="techno" id="techno">
+                            <option value="HTML">HTML</option>
+                            <option value="PHP">PHP</option>
+                            <option value="SQL">SQL</option>
+                        </select>
+                    </div>
+            
+                    <div class="formdiv">
+                        <label for="textarea">Question:</label>
+                        <textarea name="textarea"></textarea>
+                    </div>
+            
+                    <div class="formdiv">
+                        <p></p>
+                        <input class="submit" type="submit" value="Submit">
+                    </div>
+                </form>
+            </main>
+        
+            <aside class="box">
+                <blockquote>
+                    Hello there! I am a first year Epitech student doing my web pool.
+                </blockquote>
+            </aside>
+        </div>
+    </div>
+    
+    <footer class="box">
+        <address>Théo Epitech Student | <a href="">+33 00 00 00 00 00</a> | Le Kremlin-Bicêtre</address>
+    </footer>
+</body>
+</html>
